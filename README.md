@@ -1,4 +1,4 @@
-![Working together](https://peppy.hr/assets/images/popcorn_bl_white.png)
+![Go forth.](https://peppy.hr/assets/images/f_bl_white.gif)
 
 I'm Fran. The plush unicorn is Peppy. Together, we make [peppynet](https://peppy.hr/).
 
