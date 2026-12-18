@@ -1,7 +1,10 @@
-![Go forth.](https://peppy.hr/assets/images/f_bl_white.gif)
+<p align="center">
+    <img width="50%" height="50%" alt="Take a nap." align="center" src="https://peppy.hr/assets/images/work2_bl_white.png" />
+</p>
 
-I'm Fran. The plush unicorn is Peppy. Together, we make [peppynet](https://peppy.hr/).
-
-I spent the past few years working for [AVL in Croatia](https://www.avl.com/en-hr/locations/avl-ast-doo) on various projects in the automotive sector.
-
-I am currently reverse-engineering the Final Fantasy X/X-2 [HD Remasters](https://store.steampowered.com/app/359870/FINAL_FANTASY_XX2_HD_Remaster/), and developing [Fahrenheit](https://github.com/peppy-enterprises/fahrenheit/), the mod framework for them.
+I'm **Fran**. The plush unicorn is **Peppy**. Together, we've worked on:
+- Getting a team of 100 engineers in the [FSB Racing Team](https://www.fsb-racing.com/) networked and organized on a shoestring budget.
+  - I had the honor of speaking about this at the [Croatian Linux Users' Conference](https://www.youtube.com/watch?v=0oPXE-Cwips).
+- A high-performance telemetry system for Formula Student vehicles that outperformed competition by an order of magnitude.
+- A system used in testing of autonomous driver assistance systems in road cars.
+- The mod loader and framework for the [Final Fantasy X & X-2 HD Remasters](https://store.steampowered.com/app/359870/FINAL_FANTASY_XX2_HD_Remaster/), [Fahrenheit](https://github.com/peppy-enterprises/fahrenheit/).
