@@ -1,5 +1,7 @@
 <p align="center">
-    <img width="50%" height="50%" alt="Take a nap." align="center" src="https://peppy.hr/assets/images/work2_bl_white.png" />
+    <img width="33%" height="33%" alt="Work hard."         align="center" src="https://peppy.hr/assets/images/work2_bl_white.png" />
+    <img width="33%" height="33%" alt="Eat up."            align="center" src="https://peppy.hr/assets/images/popcorn_bl_white.png" />
+    <img width="33%" height="33%" alt="...and take a nap." align="center" src="https://peppy.hr/assets/images/sleep_bl_white.png" />
 </p>
 
 I'm **Fran**. The plush unicorn is **Peppy**. Together, we've worked on:
