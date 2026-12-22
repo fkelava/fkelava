@@ -3,7 +3,7 @@
     <img width="33%" height="33%" alt="Eat up."    align="center" src="https://peppy.hr/assets/images/popcorn_bl_white.png" />
 </p>
 
-I'm **Fran**. The plush unicorn is **Peppy**. Together, we've worked on:
+My plush unicorn Peppy and I have worked together on:
 - A high-performance telemetry system for Formula Student vehicles that outperformed competition by an order of magnitude.
 - A system used in testing of autonomous driver assistance systems in road cars.
 - [Fahrenheit](https://github.com/peppy-enterprises/fahrenheit/), the mod loader and framework for the [Final Fantasy X & X-2 HD Remasters](https://store.steampowered.com/app/359870/FINAL_FANTASY_XX2_HD_Remaster/).
